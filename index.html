@@ -1,0 +1,1745 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102747">
+
+  <title>BuildWise — Construction Cost Intelligence</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- =========================================
+     BUILDWISE 3D LOGIN SCREEN
+========================================= -->
+
+<section class="login-screen" id="loginScreen">
+
+  <div class="login-visual">
+
+    <div class="login-brand">
+      <span class="login-brand-icon">▥</span>
+      BUILD<span>WISE</span>
+    </div>
+
+    <div class="login-heading">
+      <span>CONSTRUCTION INTELLIGENCE PLATFORM</span>
+
+      <h1>
+        Build smarter.<br>
+        Build with confidence.
+      </h1>
+
+      <p>
+        Plan projects, visualize construction and manage
+        every cost in one place.
+      </p>
+    </div>
+
+    <!-- 3D CONSTRUCTION VISUAL -->
+    <div class="login-3d-world">
+
+      <div class="login-grid"></div>
+
+      <div class="login-building building-one"></div>
+      <div class="login-building building-two"></div>
+      <div class="login-building building-three"></div>
+
+      <div class="login-crane crane-one"></div>
+      <div class="login-crane crane-two"></div>
+
+      <div class="login-ground"></div>
+      <div class="login-orbit"></div>
+
+    </div>
+
+    <div class="login-visual-footer">
+      <span>● DIGITAL TWIN EXPERIENCE</span>
+      <span>3D CONSTRUCTION VISUALIZATION</span>
+    </div>
+
+  </div>
+
+  <!-- LOGIN FORM -->
+  <div class="login-form-area">
+
+    <form class="login-card" id="loginForm">
+
+      <div class="login-small-brand">
+        BUILDWISE / WORKSPACE
+      </div>
+
+      <h2>Welcome back</h2>
+
+      <p>
+        Sign in to access your construction workspace.
+      </p>
+
+      <label for="loginEmail">
+        Email address
+      </label>
+
+      <input
+        id="loginEmail"
+        type="email"
+        placeholder="Enter your email"
+        autocomplete="username"
+        required
+      >
+
+      <label for="loginPassword">
+        Password
+      </label>
+
+      <div class="password-wrap">
+
+        <input
+          id="loginPassword"
+          type="password"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+          required
+        >
+
+        <button type="button" id="togglePassword">
+          Show
+        </button>
+
+      </div>
+
+      <div class="login-options">
+
+        <label class="remember-label">
+          <input type="checkbox" id="rememberMe">
+          Remember me
+        </label>
+
+        <span>Secure workspace</span>
+
+      </div>
+
+      <p class="login-error" id="loginError"></p>
+
+      <button class="login-submit" type="submit">
+        Sign in to BuildWise
+        <span>→</span>
+      </button>
+
+      <div class="login-divider">
+        <span></span>
+        BUILDWISE
+        <span></span>
+      </div>
+
+      <small class="login-security">
+        Construction Cost Intelligence Platform
+      </small>
+
+    </form>
+
+  </div>
+
+</section>
+
+<!-- =========================================
+     EXISTING BUILDWISE APPLICATION
+========================================= -->
+
+<div class="ambient ambient-a"></div>
+<div class="ambient ambient-b"></div>
+
+<div class="app-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <a class="brand" href="#" aria-label="BuildWise home">
+
+      <span class="brand-mark">
+        <i></i>
+        <i></i>
+        <i></i>
+      </span>
+
+      <span>
+        build<span class="brand-light">wise</span>
+        <small>PROJECT INTELLIGENCE</small>
+      </span>
+
+    </a>
+
+    <div class="workspace-label">
+      WORKSPACE
+    </div>
+
+    <nav id="mainNav">
+
+      <button class="nav-item active" data-page="overview">
+        <span>◫</span> Overview
+      </button>
+
+      <button class="nav-item" data-page="design">
+        <span>⌂</span> 3D Design
+      </button>
+
+      <button class="nav-item" data-page="estimation">
+        <span>⌁</span> Cost estimation
+      </button>
+
+      <button class="nav-item" data-page="materials">
+        <span>▦</span> Materials
+      </button>
+
+      <button class="nav-item" data-page="labour">
+        <span>♙</span> Labour
+      </button>
+
+      <button class="nav-item" data-page="budget">
+        <span>⇄</span> Budget comparison
+      </button>
+
+      <button class="nav-item" data-page="expenses">
+        <span>◉</span> Expense analysis
+      </button>
+
+      <button class="nav-item" data-page="reports">
+        <span>▤</span> Financial reports
+      </button>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <div class="help-card">
+        <div class="help-orb">✦</div>
+        <b>Build with clarity.</b>
+        <p>
+          Keep every project decision backed by numbers.
+        </p>
+        <button id="helpBtn">
+          Quick guide <span>↗</span>
+        </button>
+      </div>
+
+      <div class="profile">
+        <div class="avatar">PM</div>
+
+        <div>
+          <b>Project Manager</b>
+          <small>Workspace admin</small>
+        </div>
+
+        <span class="online-dot"></span>
+      </div>
+
+    </div>
+
+  </aside>
+
+  <!-- MAIN APPLICATION -->
+  <main class="main">
+
+    <header class="topbar">
+
+      <button class="mobile-menu" id="menuBtn">
+        ☰
+      </button>
+
+      <div class="crumb">
+        Workspace
+        <span>/</span>
+        <b id="crumbName">Overview</b>
+      </div>
+
+      <div class="top-actions">
+
+        <span class="live-pill">
+          <i></i> LOCAL WORKSPACE
+        </span>
+
+        <button
+          class="icon-btn"
+          id="exportTop"
+          title="Export report"
+        >
+          ⇩
+        </button>
+
+        <div class="top-avatar">PM</div>
+
+      </div>
+
+    </header>
+
+    <!-- =========================================
+         PAGE 1: DASHBOARD / OVERVIEW
+    ========================================== -->
+
+    <section class="page active" id="page-overview">
+
+      <section
+        class="digital-twin-shell"
+        aria-label="Live construction digital twin dashboard"
+      >
+
+        <div class="twin-topbar">
+
+          <div class="twin-brand">
+
+            <span class="twin-brand-icon">▥</span>
+
+            <b>BUILDWISE</b>
+
+            <i></i>
+
+            <span>DIGITAL TWIN</span>
+
+            <i></i>
+
+            <span>
+              PROJECT:
+              <strong id="twinProjectName">
+                RIVERSIDE RESIDENCE
+              </strong>
+            </span>
+
+            <i></i>
+
+            <span>
+              SITE STATUS:
+              <strong class="status-on-track">
+                ON TRACK
+              </strong>
+            </span>
+
+          </div>
+
+          <div class="twin-top-actions">
+
+            <span class="twin-clock" id="twinClock">
+              LIVE MODEL
+            </span>
+
+            <button
+              class="twin-icon"
+              id="twinFocus"
+              title="Focus 3D model"
+            >
+              ⌕
+            </button>
+
+            <button
+              class="twin-icon notification"
+              id="twinAlerts"
+              title="Project alerts"
+            >
+              ♧<i></i>
+            </button>
+
+            <span class="twin-user">PM</span>
+
+          </div>
+
+        </div>
+
+        <div class="twin-layout">
+
+          <!-- PROJECT TIMELINE -->
+          <aside class="twin-card timeline-card">
+
+            <div class="twin-card-head">
+
+              <div>
+                <span class="panel-kicker">
+                  PROJECT CONTROL
+                </span>
+
+                <h3>Project timelines</h3>
+              </div>
+
+              <span class="twin-more">•••</span>
+
+            </div>
+
+            <div class="timeline-meta">
+              <span>Milestones</span>
+              <b>PRIORITY: HIGH</b>
+            </div>
+
+            <div class="quarter-tabs">
+              <span class="selected">Q2 2026</span>
+              <span>Q3</span>
+              <span>Q4</span>
+            </div>
+
+            <div class="milestone-title">
+              Construction milestones
+              <strong>68% overall</strong>
+            </div>
+
+            <div class="milestone-list">
+
+              <div class="milestone">
+                <span>Foundation</span>
+                <div><i style="width:85%"></i></div>
+                <b>85%</b>
+              </div>
+
+              <div class="milestone">
+                <span>Structural steel</span>
+                <div><i style="width:62%"></i></div>
+                <b>62%</b>
+              </div>
+
+              <div class="milestone">
+                <span>Cladding</span>
+                <div><i style="width:45%"></i></div>
+                <b>45%</b>
+              </div>
+
+              <div class="milestone">
+                <span>MEP & finishing</span>
+                <div><i style="width:15%"></i></div>
+                <b>15%</b>
+              </div>
+
+            </div>
+
+            <div class="twin-progress-pair">
+
+              <div>
+                <span>Completed</span>
+                <b>68%</b>
+                <i><em style="width:68%"></em></i>
+              </div>
+
+              <div>
+                <span>In progress</span>
+                <b>32%</b>
+                <i><em style="width:32%"></em></i>
+              </div>
+
+            </div>
+
+            <div class="gantt-mini">
+
+              <div class="gantt-head">
+                <b>PHASE SCHEDULE</b>
+                <span>Q2&nbsp;&nbsp;&nbsp;&nbsp; Q3&nbsp;&nbsp;&nbsp;&nbsp; Q4</span>
+              </div>
+
+              <div class="gantt-row">
+                <span></span>
+                <i class="gantt-a"></i>
+              </div>
+
+              <div class="gantt-row">
+                <span></span>
+                <i class="gantt-b"></i>
+              </div>
+
+              <div class="gantt-row">
+                <span></span>
+                <i class="gantt-c"></i>
+              </div>
+
+              <div class="gantt-row">
+                <span></span>
+                <i class="gantt-d"></i>
+              </div>
+
+            </div>
+
+            <div class="timeline-foot">
+              <span class="pulse-dot"></span>
+              Schedule baseline · Demo data
+            </div>
+
+          </aside>
+
+          <!-- 3D DIGITAL TWIN -->
+          <div class="twin-scene-column">
+
+            <div class="scene-label scene-label-top">
+              <span class="scene-live-dot"></span>
+              INTERACTIVE 3D SITE MODEL
+              <span>01 / 03</span>
+            </div>
+
+            <canvas
+              class="three-scene"
+              id="threeScene"
+              aria-label="Interactive Three.js 3D construction site with three illuminated towers and cranes"
+            ></canvas>
+
+            <div class="scene-grid-overlay"></div>
+
+            <div class="scene-callout callout-left">
+              <b>TOWER A</b>
+              <span>STRUCTURE / 85%</span>
+            </div>
+
+            <div class="scene-callout callout-right">
+              <b>TOWER B</b>
+              <span>FACADE / 62%</span>
+            </div>
+
+            <div class="scene-priority">
+              <span></span>
+              PRIORITY: HIGH
+            </div>
+
+            <div class="scene-model-caption">
+              <b>RIVERSIDE / PHASE 02</b>
+              <span>
+                BUILDING INFORMATION MODEL · LIVE PREVIEW
+              </span>
+            </div>
+
+          </div>
+
+          <!-- SITE RESOURCES -->
+          <aside class="twin-card resource-card" id="twinResources">
+
+            <div class="twin-card-head">
+
+              <div>
+                <span class="panel-kicker">
+                  SITE RESOURCES
+                </span>
+                <h3>Resource allocation</h3>
+              </div>
+
+              <span class="twin-more">•••</span>
+
+            </div>
+
+            <div class="resource-box workforce-box">
+
+              <div class="resource-box-head">
+                <span>♙ &nbsp; Workforce</span>
+                <b class="resource-status">ONSITE</b>
+              </div>
+
+              <div class="workforce-content">
+
+                <div class="worker-ring">
+                  <div>
+                    <b id="twinWorkers">21</b>
+                    <small>WORKERS</small>
+                  </div>
+                </div>
+
+                <div class="worker-details">
+
+                  <span>
+                    <i class="cyan-dot"></i>
+                    Project completion
+                    <b>68%</b>
+                  </span>
+
+                  <span>
+                    <i class="purple-dot"></i>
+                    Budget utilized
+                    <b id="twinBudgetUsed">58%</b>
+                  </span>
+
+                  <span>
+                    <i class="pink-dot"></i>
+                    Cost variance
+                    <b id="twinVariance">On plan</b>
+                  </span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="resource-box materials-box">
+
+              <div class="resource-box-head">
+                <span>▱ &nbsp; Materials</span>
+                <b class="resource-status purple-status">
+                  TRACKED
+                </b>
+              </div>
+
+              <div class="material-util" id="twinMaterials">
+
+                <div>
+                  <span>Concrete</span>
+                  <b>62%</b>
+                  <i><em style="width:62%"></em></i>
+                </div>
+
+                <div>
+                  <span>Steel</span>
+                  <b>75%</b>
+                  <i><em style="width:75%"></em></i>
+                </div>
+
+                <div>
+                  <span>Aggregates</span>
+                  <b>48%</b>
+                  <i><em style="width:48%"></em></i>
+                </div>
+
+                <div>
+                  <span>Masonry</span>
+                  <b>53%</b>
+                  <i><em style="width:53%"></em></i>
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="resource-box equipment-box">
+
+              <div class="resource-box-head">
+                <span>⚒ &nbsp; Equipment</span>
+                <b class="resource-status">ACTIVE</b>
+              </div>
+
+              <div class="equipment-summary">
+                <b id="twinEquipmentSpend">₹2.6L</b>
+                <span>Equipment allocation</span>
+                <small id="twinEquipmentActual">
+                  Actual spend ₹2.6L
+                </small>
+              </div>
+
+              <div class="resource-sparkline">
+
+                <svg
+                  viewBox="0 0 260 58"
+                  preserveAspectRatio="none"
+                  aria-label="Illustrative equipment utilization trend"
+                >
+
+                  <defs>
+                    <linearGradient
+                      id="sparkFill"
+                      x1="0"
+                      x2="0"
+                      y1="0"
+                      y2="1"
+                    >
+                      <stop
+                        offset="0"
+                        stop-color="#53d9e8"
+                        stop-opacity=".35"
+                      />
+                      <stop
+                        offset="1"
+                        stop-color="#53d9e8"
+                        stop-opacity="0"
+                      />
+                    </linearGradient>
+                  </defs>
+
+                  <path
+                    d="M0 48 L28 38 L55 32 L82 33 L108 22 L133 28 L158 9 L184 18 L210 14 L235 5 L260 8 L260 58 L0 58Z"
+                    fill="url(#sparkFill)"
+                  />
+
+                  <path
+                    d="M0 48 L28 38 L55 32 L82 33 L108 22 L133 28 L158 9 L184 18 L210 14 L235 5 L260 8"
+                    fill="none"
+                    stroke="#55d8e7"
+                    stroke-width="2"
+                  />
+
+                </svg>
+
+              </div>
+
+              <div class="equipment-legend">
+                <span><i></i> Allocated</span>
+                <span><i></i> Utilization trend</span>
+              </div>
+
+            </div>
+
+          </aside>
+
+        </div>
+
+        <div class="twin-bottomline">
+
+          <span>
+            MODEL ID <b>BW-RT-026</b>
+          </span>
+
+          <span>
+            COORDINATE SYSTEM <b>LOCAL SITE GRID</b>
+          </span>
+
+          <span>
+            RENDER ENGINE <b>THREE.JS / WEBGL</b>
+          </span>
+
+          <span class="twin-bottom-live">
+            <i></i> MODEL SYNCHRONIZED
+          </span>
+
+        </div>
+
+      </section>
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow dark">AT A GLANCE</div>
+          <h2>Project overview</h2>
+        </div>
+
+        <div class="period-select">
+          <span>Reporting period</span>
+          <b>All time⌄</b>
+        </div>
+
+      </div>
+
+      <div class="stats-grid" id="statsGrid"></div>
+
+      <div class="content-grid">
+
+        <div class="panel chart-panel">
+
+          <div class="panel-head">
+            <div>
+              <h3>Budget performance</h3>
+              <p>Estimated vs actual project spend</p>
+            </div>
+
+            <span class="legend">
+              <i class="legend-est"></i> Estimated
+              <i class="legend-act"></i> Actual
+            </span>
+          </div>
+
+          <div class="chart-wrap">
+            <canvas id="budgetChart" height="220"></canvas>
+          </div>
+
+        </div>
+
+        <div class="panel allocation-panel">
+
+          <div class="panel-head">
+            <div>
+              <h3>Cost allocation</h3>
+              <p>Where your budget is going</p>
+            </div>
+
+            <span class="more-dot">•••</span>
+          </div>
+
+          <div class="donut-wrap">
+
+            <div class="donut" id="allocationDonut">
+              <div>
+                <b id="donutTotal">₹0</b>
+                <small>Total cost</small>
+              </div>
+            </div>
+
+          </div>
+
+          <div
+            class="allocation-legend"
+            id="allocationLegend"
+          ></div>
+
+        </div>
+
+      </div>
+
+      <div class="panel projects-panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Active projects</h3>
+            <p>
+              Quick view of project budgets and progress
+            </p>
+          </div>
+
+          <button class="text-btn" data-go="estimation">
+            Manage estimates ↗
+          </button>
+
+        </div>
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>PROJECT</th>
+                <th>LOCATION</th>
+                <th>ESTIMATED BUDGET</th>
+                <th>ACTUAL COST</th>
+                <th>UTILIZATION</th>
+                <th>STATUS</th>
+              </tr>
+            </thead>
+
+            <tbody id="projectTable"></tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PAGE 2: COST ESTIMATION
+    ========================================== -->
+
+    <section class="page" id="page-estimation">
+
+      <div class="page-title">
+
+        <div>
+          <div class="eyebrow dark">PLAN THE NUMBERS</div>
+          <h1>Cost estimation</h1>
+          <p>
+            Build a complete project estimate from materials,
+            labour and overheads.
+          </p>
+        </div>
+
+        <button class="btn btn-primary" id="saveEstimate">
+          Save estimate ↗
+        </button>
+
+      </div>
+
+      <div class="form-layout">
+
+        <div class="panel form-panel">
+
+          <h3>Project details</h3>
+
+          <div class="field-grid">
+
+            <label>
+              Project name
+              <input
+                id="projectName"
+                value="Riverside Residence"
+                placeholder="e.g. Office renovation"
+              >
+            </label>
+
+            <label>
+              Location
+              <input
+                id="projectLocation"
+                value="Bengaluru, Karnataka"
+                placeholder="City, State"
+              >
+            </label>
+
+            <label>
+              Project type
+              <select id="projectType">
+                <option>Residential</option>
+                <option>Commercial</option>
+                <option>Infrastructure</option>
+                <option>Industrial</option>
+                <option>Renovation</option>
+              </select>
+            </label>
+
+            <label>
+              Built-up area (sq. ft.)
+              <input
+                id="projectArea"
+                type="number"
+                min="0"
+                value="2400"
+              >
+            </label>
+
+            <label>
+              Start date
+              <input id="startDate" type="date">
+            </label>
+
+            <label>
+              Target completion
+              <input id="endDate" type="date">
+            </label>
+
+          </div>
+
+          <div class="divider"></div>
+
+          <h3>Cost components</h3>
+
+          <div class="field-grid">
+
+            <label>
+              Material cost (₹)
+              <input
+                id="estimateMaterial"
+                type="number"
+                min="0"
+                value="1850000"
+              >
+            </label>
+
+            <label>
+              Labour cost (₹)
+              <input
+                id="estimateLabour"
+                type="number"
+                min="0"
+                value="920000"
+              >
+            </label>
+
+            <label>
+              Equipment & machinery (₹)
+              <input
+                id="estimateEquipment"
+                type="number"
+                min="0"
+                value="260000"
+              >
+            </label>
+
+            <label>
+              Other expenses (₹)
+              <input
+                id="estimateOther"
+                type="number"
+                min="0"
+                value="140000"
+              >
+            </label>
+
+            <label>
+              Contingency (%)
+              <input
+                id="contingency"
+                type="number"
+                min="0"
+                max="100"
+                value="8"
+              >
+            </label>
+
+            <label>
+              Tax / GST (%)
+              <input
+                id="taxRate"
+                type="number"
+                min="0"
+                max="100"
+                value="0"
+              >
+            </label>
+
+          </div>
+
+          <p class="hint">
+            Contingency is calculated on direct costs.
+            Tax is applied after contingency.
+          </p>
+
+        </div>
+
+        <div class="panel estimate-summary">
+
+          <div class="summary-top">
+            <span class="summary-icon">⌁</span>
+            <span class="status-chip">LIVE CALCULATION</span>
+          </div>
+
+          <h3>Estimated project budget</h3>
+
+          <div class="big-total" id="estimateTotal">
+            ₹0
+          </div>
+
+          <p>
+            Automatically updates as you edit cost components.
+          </p>
+
+          <div
+            class="summary-lines"
+            id="estimateBreakdown"
+          ></div>
+
+          <div class="summary-foot">
+            <span>Cost per sq. ft.</span>
+            <b id="costPerSqft">₹0</b>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Saved estimates</h3>
+            <p>Your saved project budgets</p>
+          </div>
+
+          <button class="text-btn" id="clearEstimateForm">
+            Reset form ↺
+          </button>
+
+        </div>
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>PROJECT</th>
+                <th>TYPE</th>
+                <th>AREA</th>
+                <th>ESTIMATED TOTAL</th>
+                <th>DATE SAVED</th>
+                <th>ACTION</th>
+              </tr>
+            </thead>
+
+            <tbody id="estimatesTable"></tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PAGE 3: MATERIALS
+    ========================================== -->
+
+    <section class="page" id="page-materials">
+
+      <div class="page-title">
+
+        <div>
+          <div class="eyebrow dark">QUANTITIES × RATES</div>
+          <h1>Material calculator</h1>
+          <p>
+            Track quantities, unit rates and the total
+            material procurement cost.
+          </p>
+        </div>
+
+        <button class="btn btn-primary" id="addMaterial">
+          ＋ Add material
+        </button>
+
+      </div>
+
+      <div class="stats-grid compact" id="materialStats"></div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Material inventory & costing</h3>
+            <p>
+              Edit any cell to instantly recalculate the line total.
+            </p>
+          </div>
+
+          <button class="btn btn-outline" id="exportMaterials">
+            Export CSV ↓
+          </button>
+
+        </div>
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>MATERIAL</th>
+                <th>CATEGORY</th>
+                <th>QUANTITY</th>
+                <th>UNIT</th>
+                <th>RATE (₹)</th>
+                <th>WASTAGE %</th>
+                <th>LINE TOTAL</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody id="materialsTable"></tbody>
+
+          </table>
+
+        </div>
+
+        <div class="table-total">
+          <span>Materials grand total</span>
+          <b id="materialGrandTotal">₹0</b>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PAGE 4: LABOUR
+    ========================================== -->
+
+    <section class="page" id="page-labour">
+
+      <div class="page-title">
+
+        <div>
+          <div class="eyebrow dark">PEOPLE × PRODUCTIVITY</div>
+          <h1>Labour calculator</h1>
+          <p>
+            Estimate workforce costs by trade, headcount,
+            duration and daily wage.
+          </p>
+        </div>
+
+        <button class="btn btn-primary" id="addLabour">
+          ＋ Add workforce
+        </button>
+
+      </div>
+
+      <div class="stats-grid compact" id="labourStats"></div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Workforce cost breakdown</h3>
+            <p>
+              Cost = workers × working days × daily wage
+            </p>
+          </div>
+
+          <button class="btn btn-outline" id="exportLabour">
+            Export CSV ↓
+          </button>
+
+        </div>
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>TRADE / ROLE</th>
+                <th>WORKERS</th>
+                <th>DAYS</th>
+                <th>DAILY WAGE (₹)</th>
+                <th>OVERTIME (₹)</th>
+                <th>TOTAL COST</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody id="labourTable"></tbody>
+
+          </table>
+
+        </div>
+
+        <div class="table-total">
+          <span>Total labour cost</span>
+          <b id="labourGrandTotal">₹0</b>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PAGE 5: BUDGET COMPARISON
+    ========================================== -->
+
+    <section class="page" id="page-budget">
+
+      <div class="page-title">
+
+        <div>
+          <div class="eyebrow dark">PLAN VS REALITY</div>
+          <h1>Budget comparison</h1>
+          <p>
+            Understand budget utilization and spot overruns
+            before they grow.
+          </p>
+        </div>
+
+        <button class="btn btn-outline" id="budgetExport">
+          Export comparison ↓
+        </button>
+
+      </div>
+
+      <div class="stats-grid compact" id="budgetStats"></div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Budget vs actual by category</h3>
+            <p>
+              Adjust actuals to keep the forecast up to date.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>COST CATEGORY</th>
+                <th>PLANNED (₹)</th>
+                <th>ACTUAL (₹)</th>
+                <th>VARIANCE (₹)</th>
+                <th>UTILIZATION</th>
+                <th>HEALTH</th>
+              </tr>
+            </thead>
+
+            <tbody id="budgetTable"></tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+      <div class="panel comparison-panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Utilization by category</h3>
+            <p>
+              Actual spend as a percentage of planned budget
+            </p>
+          </div>
+
+        </div>
+
+        <div
+          id="utilizationBars"
+          class="utilization-bars"
+        ></div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PAGE 6: EXPENSE ANALYSIS
+    ========================================== -->
+
+    <section class="page" id="page-expenses">
+
+      <div class="page-title">
+
+        <div>
+          <div class="eyebrow dark">FOLLOW EVERY RUPEE</div>
+          <h1>Expense analysis</h1>
+          <p>
+            Record project expenses and understand
+            where money is being spent.
+          </p>
+        </div>
+
+        <button class="btn btn-primary" id="addExpense">
+          ＋ Record expense
+        </button>
+
+      </div>
+
+      <div class="stats-grid compact" id="expenseStats"></div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Expense ledger</h3>
+            <p>Log, review and remove project expenses.</p>
+          </div>
+
+          <div class="inline-actions">
+
+            <select id="expenseFilter">
+              <option value="All">All categories</option>
+              <option>Materials</option>
+              <option>Labour</option>
+              <option>Equipment</option>
+              <option>Transport</option>
+              <option>Permits</option>
+              <option>Utilities</option>
+              <option>Other</option>
+            </select>
+
+            <button class="btn btn-outline" id="exportExpenses">
+              Export CSV ↓
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>DATE</th>
+                <th>DESCRIPTION</th>
+                <th>CATEGORY</th>
+                <th>VENDOR / PAID TO</th>
+                <th>PAYMENT</th>
+                <th>AMOUNT (₹)</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody id="expensesTable"></tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Expense category mix</h3>
+            <p>Share of recorded expenditure</p>
+          </div>
+
+        </div>
+
+        <div class="expense-mix" id="expenseMix"></div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PAGE 7: FINANCIAL REPORTS
+    ========================================== -->
+
+    <section class="page" id="page-reports">
+
+      <div class="page-title">
+
+        <div>
+          <div class="eyebrow dark">
+            DECISIONS, BACKED BY DATA
+          </div>
+
+          <h1>Financial reports</h1>
+
+          <p>
+            Generate a snapshot of project costs,
+            budget health and cash outflow.
+          </p>
+        </div>
+
+        <div class="inline-actions">
+
+          <button class="btn btn-outline" id="printReport">
+            Print report ↗
+          </button>
+
+          <button class="btn btn-primary" id="downloadReport">
+            Download CSV ↓
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="report-cover">
+
+        <div>
+
+          <div class="eyebrow">
+            BUILDWISE FINANCIAL SUMMARY
+          </div>
+
+          <h2>
+            Know your numbers.<br>
+            <em>Own your outcome.</em>
+          </h2>
+
+          <p id="reportDate"></p>
+
+        </div>
+
+        <div class="report-graphic">
+
+          <div class="report-cube">
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+
+          <span>
+            PROJECT FINANCE<br>
+            OVERVIEW
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="stats-grid compact" id="reportStats"></div>
+
+      <div class="content-grid">
+
+        <div class="panel">
+
+          <div class="panel-head">
+            <div>
+              <h3>Financial breakdown</h3>
+              <p>Estimated allocation across cost heads</p>
+            </div>
+          </div>
+
+          <div
+            id="reportBreakdown"
+            class="report-breakdown"
+          ></div>
+
+        </div>
+
+        <div class="panel">
+
+          <div class="panel-head">
+            <div>
+              <h3>Budget health</h3>
+              <p>Current financial position</p>
+            </div>
+          </div>
+
+          <div id="healthCard" class="health-card"></div>
+
+        </div>
+
+      </div>
+
+      <div class="panel">
+
+        <div class="panel-head">
+
+          <div>
+            <h3>Report notes</h3>
+            <p>
+              Auto-generated observations from current workspace data
+            </p>
+          </div>
+
+        </div>
+
+        <ul class="insights-list" id="reportInsights"></ul>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         PAGE: CLIENT 3D DESIGN STUDIO
+    ========================================== -->
+    <section class="page" id="page-design">
+      <div class="page-title">
+        <div>
+          <div class="eyebrow dark">CLIENT DESIGN WORKSPACE</div>
+          <h1>3D Design Studio</h1>
+          <p>Enter a client's building requirements and generate an interactive concept model.</p>
+        </div>
+        <span class="live-pill"><i></i> INTERACTIVE DESIGN</span>
+      </div>
+
+      <div class="design-layout">
+        <section class="panel design-input-panel">
+          <div class="panel-head">
+            <div><h3>Project requirements</h3><p>Start with a saved project or enter new client details</p></div>
+          </div>
+          <form id="designForm" class="design-form">
+            <label class="design-field full">
+              <span>Use an existing project (optional)</span>
+              <select id="designProject">
+                <option value="">Create a new client design</option>
+              </select>
+            </label>
+            <label class="design-field full">
+              <span>Client / project name</span>
+              <input id="designClient" type="text" placeholder="e.g. Sharma Residence" required>
+            </label>
+            <div class="design-field">
+              <span>Plot / built-up area (sq. ft.)</span>
+              <input id="designArea" type="number" min="200" max="50000" value="1200" required>
+            </div>
+            <div class="design-field">
+              <span>Number of floors</span>
+              <input id="designFloors" type="number" min="1" max="5" value="1" required>
+            </div>
+            <div class="design-field">
+              <span>Bedrooms</span>
+              <input id="designBedrooms" type="number" min="0" max="20" value="3" required>
+            </div>
+            <div class="design-field">
+              <span>Bathrooms</span>
+              <input id="designBathrooms" type="number" min="1" max="20" value="2" required>
+            </div>
+            <div class="design-field">
+              <span>Kitchen</span>
+              <input id="designKitchen" type="number" min="0" max="5" value="1" required>
+            </div>
+            <div class="design-field">
+              <span>Living / dining rooms</span>
+              <input id="designLiving" type="number" min="0" max="10" value="1" required>
+            </div>
+            <label class="design-field full">
+              <span>Building type</span>
+              <select id="designType">
+                <option>Residential</option><option>Commercial</option><option>Office</option><option>Villa</option>
+              </select>
+            </label>
+            <button class="btn btn-primary design-generate" type="submit">Generate 3D Design ↗</button>
+            <p class="design-note">This creates a parametric concept layout from the entered dimensions and room counts. It is a visualization, not a certified architectural drawing.</p>
+          </form>
+        </section>
+
+        <section class="design-view-column">
+          <div class="panel design-view-panel">
+            <div class="design-view-head">
+              <div><h3 id="designModelTitle">Your 3D building model</h3><p id="designModelSubtitle">Enter requirements and select Generate 3D Design</p></div>
+              <div class="design-controls">
+                <select id="designFloorView" aria-label="Choose floor"><option value="all">All floors</option></select>
+                <button class="btn btn-outline" id="designReset" type="button">Reset view</button>
+              </div>
+            </div>
+            <div class="design-canvas-wrap">
+              <canvas id="designCanvas" aria-label="Interactive 3D building design model"></canvas>
+              <div class="design-canvas-hint">Drag to rotate · Scroll to zoom · Right-drag to pan</div>
+              <div class="design-empty" id="designEmpty"><b>3D preview will appear here</b><span>Enter the client's requirements to generate a model.</span></div>
+            </div>
+          </div>
+          <div class="design-summary-grid" id="designSummary">
+            <div class="design-summary"><span>Built-up area</span><b>—</b></div>
+            <div class="design-summary"><span>Floors</span><b>—</b></div>
+            <div class="design-summary"><span>Rooms</span><b>—</b></div>
+            <div class="design-summary"><span>Room layout</span><b>—</b></div>
+          </div>
+          <div class="panel design-room-panel">
+            <div class="panel-head"><div><h3>Room schedule</h3><p>Indicative room allocation for the generated concept</p></div></div>
+            <div class="design-room-list" id="designRoomList"><p>Generate a design to view the room schedule.</p></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <footer>
+      BUILDWISE
+      <span>•</span>
+      Construction cost intelligence
+      <span class="footer-right">
+        Made for better-built projects
+      </span>
+    </footer>
+
+  </main>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="modalBackdrop">
+
+  <div class="modal" role="dialog" aria-modal="true">
+
+    <div class="modal-head">
+
+      <div>
+        <div class="eyebrow dark" id="modalEyebrow">
+          ADD ITEM
+        </div>
+
+        <h3 id="modalTitle">New entry</h3>
+      </div>
+
+      <button class="close-btn" id="closeModal">
+        ×
+      </button>
+
+    </div>
+
+    <form id="entryForm">
+
+      <div id="modalFields" class="modal-fields"></div>
+
+      <div class="modal-actions">
+
+        <button
+          type="button"
+          class="btn btn-outline"
+          id="cancelModal"
+        >
+          Cancel
+        </button>
+
+        <button
+          type="submit"
+          class="btn btn-primary"
+        >
+          Save entry ↗
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/"
+  }
+}
+</script>
+
+<!-- =========================================
+     EXISTING JAVASCRIPT FILES
+========================================= -->
+
+<script src="app.js"></script>
+<script type="module" src="scene3d.js"></script>
+<script type="module" src="design3d.js"></script>
+
+<!-- =========================================
+     LOGIN FUNCTIONALITY
+========================================= -->
+
+<script>
+(function () {
+    // Prevent the 3D design form from reloading the page
+  const designForm = document.getElementById("designForm");
+
+  if (designForm) {
+    designForm.addEventListener("submit", function(event) {
+      event.preventDefault();
+    });
+  }
+
+  const loginForm = document.getElementById("loginForm");
+  const loginScreen = document.getElementById("loginScreen");
+
+  const passwordInput =
+    document.getElementById("loginPassword");
+
+  const togglePassword =
+    document.getElementById("togglePassword");
+
+  const loginError =
+    document.getElementById("loginError");
+
+  // Show / hide password
+  togglePassword.addEventListener("click", function () {
+
+    const isPassword =
+      passwordInput.type === "password";
+
+    passwordInput.type =
+      isPassword ? "text" : "password";
+
+    togglePassword.textContent =
+      isPassword ? "Hide" : "Show";
+
+  });
+
+  // Login form
+  loginForm.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    const email =
+      document.getElementById("loginEmail").value.trim();
+
+    const password =
+      passwordInput.value.trim();
+
+    if (!email || !password) {
+
+      loginError.textContent =
+        "Please enter your email and password.";
+
+      return;
+
+    }
+
+    loginError.textContent = "";
+
+    // Hide login and show existing dashboard
+    loginScreen.classList.add("is-hidden");
+
+    setTimeout(function () {
+
+      loginScreen.remove();
+
+    }, 550);
+
+  });
+
+})();
+</script>
+
+</body>
+</html>
